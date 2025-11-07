@@ -16,6 +16,6 @@ It performs basic arithmetic operations such as **addition, subtraction, multipl
 - **JavaScript (ES6)** – Logic and interactivity  
 
 ##  Live Demo
-👉 [Click Here to View Project](i)
+[Click Here to View Project]( https://lubaiqa.github.io/CodeAlpha_Basic-Calculator/)
 
 
